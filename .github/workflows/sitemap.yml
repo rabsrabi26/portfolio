@@ -1,0 +1,44 @@
+name: Update sitemap
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - assets/photo.jpg
+      - assets/lab.js
+      - assets/research.js
+      - scripts/build-sitemap.mjs
+      - .github/workflows/sitemap.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sitemap
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Build sitemap.xml
+        run: node scripts/build-sitemap.mjs
+
+      - name: Commit it if it changed
+        id: commit
+        run: |
+          if git diff --quiet -- sitemap.xml; then
+            echo "sitemap.xml is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update sitemap.xml" -- sitemap.xml
+          git push || { git pull --rebase && git push; }
+          echo "changed=true" >> "$GITHUB_OUTPUT"

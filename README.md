@@ -20,6 +20,10 @@ The repository root is the site. Upload its **contents** (not the `.git` folder)
 | **Cloudflare Pages / Netlify** | Drag the folder into a new project (or connect a Git repo). `404.html` is picked up automatically and `_headers` applies. Add `rabsrabi.com` as a custom domain. |
 | **GitHub Pages** | Push to a repo, enable Pages, add `rabsrabi.com` as the custom domain. `404.html` is picked up automatically. |
 
+## Sitemap
+
+`sitemap.xml` is generated. When the page content changes on `main`, the **Update sitemap** workflow updates its date and commits it, so run `git pull` before your next local edit. If your host deploys from this repository by hand (cPanel), deploy after the workflow has finished. New public pages go in the list at the top of `scripts/build-sitemap.mjs`.
+
 ## Edit your content
 
 - **Text, jobs, projects:** `index.html`
