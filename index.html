@@ -27,10 +27,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/brand/tokens.css">
+<link rel="stylesheet" href="/assets/brand/tokens.css?v=20261127">
 <script>window.RABS_BRAND = { palette: false };</script>
-<script src="/assets/brand/brand.js"></script>
-<link rel="stylesheet" href="/assets/style.css?v=brand-20261118">
+<script src="/assets/brand/brand.js?v=20261127"></script>
+<link rel="stylesheet" href="/assets/style.css?v=brand-20261127">
 
 <script type="application/ld+json">
 {
@@ -58,7 +58,7 @@
       <svg class="mark" aria-hidden="true"><use href="#rs-mark"/></svg>
       <span class="wm">rabs<i>rabi</i></span>
     </a>
-    <nav class="links" id="links" aria-label="Primary">
+    <nav class="links" id="brand-nav" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
@@ -66,21 +66,18 @@
       <a href="#research">Research</a>
       <a href="#contact">Contact</a>
       <a href="https://blog.rabsrabi.com/">Notes <span aria-hidden="true">&nearr;</span></a>
-      <div class="seg seg-menu" role="group" aria-label="Theme">
-        <button type="button" data-theme-choice="auto" aria-pressed="true">Auto</button>
-        <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
-        <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
-      </div>
     </nav>
     <div class="tools">
       <button class="kbd-btn" id="palBtn" aria-label="Open site search" aria-haspopup="dialog" aria-controls="palBg" aria-expanded="false"><span>Search</span><kbd>Ctrl K</kbd></button>
-      <div class="seg seg-head" role="group" aria-label="Theme">
-        <button type="button" data-theme-choice="auto" aria-pressed="true">Auto</button>
-        <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
-        <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
-      </div>
-      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="links">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span data-theme-picker>
+        <button type="button" class="theme-trigger" data-theme-trigger aria-label="Theme preference: System" title="Theme preference: System">
+          <svg data-theme-trigger-icon="auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          <svg data-theme-trigger-icon="light" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg data-theme-trigger-icon="dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+        </button>
+      </span>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" data-mobile-nav-trigger aria-label="Open navigation" aria-expanded="false" aria-controls="brand-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
@@ -505,8 +502,8 @@
 <div class="toast" id="toast" role="status"></div>
 
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
-<script src="/assets/lab.js?v=brand-20261118"></script>
-<script src="/assets/app.js?v=brand-20261118"></script>
+<script src="/assets/lab.js?v=brand-20261127"></script>
+<script src="/assets/app.js?v=brand-20261127"></script>
 <script src="/assets/research.js?v=1"></script>
 </body>
 </html>

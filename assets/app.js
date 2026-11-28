@@ -19,7 +19,7 @@
   }
 
   /* ---------- theme ---------- */
-  /* The Auto / Light / Dark switch and the saved choice come from the brand kit (assets/brand/brand.js),
+  /* The theme button and the saved choice come from the brand kit (assets/brand/brand.js),
      which sends a "themechange" event whenever the theme changes. Here we only keep the browser bar color in step. */
   var metas = $$('meta[name="theme-color"]');
   var metaOrig = metas.map(function (m) { return m.getAttribute('content'); });
@@ -35,22 +35,16 @@
   }
 
   /* ---------- nav ---------- */
-  var nav = $('#nav'), links = $('#links'), menuBtn = $('#menuBtn');
+  var nav = $('#nav');
   function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 8); }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-  if (menuBtn) menuBtn.addEventListener('click', function () {
-    var open = links.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', String(open));
-  });
-  $$('#links a').forEach(function (a) {
-    a.addEventListener('click', function () { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); });
-  });
+  /* The mobile menu (open, close, Escape) comes from the brand kit: #brand-nav and [data-mobile-nav-trigger]. */
   if ('IntersectionObserver' in window) {
     var secs = $$('main section[id]');
     var spy = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (e.isIntersecting) {
-          $$('#links a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+          $$('#brand-nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
         }
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
