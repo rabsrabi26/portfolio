@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/assets/brand/tokens.css?v=20261127">
 <script>window.RABS_BRAND = { palette: false };</script>
 <script src="/assets/brand/brand.js?v=20261127"></script>
-<link rel="stylesheet" href="/assets/style.css?v=brand-20261127">
+<link rel="stylesheet" href="/assets/style.css?v=20261129d">
 
 <script type="application/ld+json">
 {
@@ -61,6 +61,7 @@
     <nav class="links" id="brand-nav" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
       <a href="#projects">Projects</a>
       <a href="#lab">Lab</a>
       <a href="#research">Research</a>
@@ -111,17 +112,20 @@
 
 <div class="wrap">
   <div class="stats" id="stats">
+  <!-- cms:stats -->
     <div class="stat rv"><div class="n"><span data-count="17">0</span></div><div class="l">engineers led across 5 branches</div></div>
     <div class="stat rv"><div class="n"><span data-count="99.9" data-dec="1">0</span>%</div><div class="l">network uptime maintained</div></div>
     <div class="stat rv"><div class="n"><span data-count="68">0</span>+</div><div class="l">enterprise links designed &amp; migrated</div></div>
     <div class="stat rv"><div class="n"><span data-count="98">0</span>–99%</div><div class="l">first-time-right link activations</div></div>
     <div class="stat rv"><div class="n"><span data-count="20">0</span>+</div><div class="l">technical training sessions delivered</div></div>
+  <!-- /cms:stats -->
   </div>
 </div>
 
 <!-- ================= ABOUT ================= -->
 <section id="about"><div class="wrap">
   <div class="eyebrow">01 / about</div>
+  <!-- cms:about -->
   <h2>Operations leader with a researcher's curiosity.</h2>
   <p class="sub">I live between two worlds: the real-time pressure of an ISP network operations floor, and the maths of wireless resource allocation.</p>
   <div class="grid2">
@@ -137,10 +141,9 @@
     </div>
   </div>
   <div class="tags rv" style="margin-top:20px">
-    <span class="tag">Bengali · native</span><span class="tag">English · full professional</span>
-    <span class="tag">IoT: Arduino, Raspberry Pi</span><span class="tag">Network security</span>
-    <span class="tag">Volunteer: Bangladesh Fire Service &amp; Civil Defence</span>
+    <span class="tag">Bengali · native</span><span class="tag">English · full professional</span><span class="tag">IoT: Arduino, Raspberry Pi</span><span class="tag">Network security</span><span class="tag">Volunteer: Bangladesh Fire Service &amp; Civil Defence</span>
   </div>
+  <!-- /cms:about -->
 </div></section>
 
 <!-- ================= EXPERIENCE ================= -->
@@ -148,6 +151,7 @@
   <div class="eyebrow">02 / experience</div>
   <h2>Where I've worked.</h2>
   <p class="sub">From a restaurant-chain IT desk to leading a zone of five ISP branches.</p>
+  <!-- cms:experience -->
   <ol class="tl">
     <li class="card rv">
       <span class="when">Oct 2025 – Present</span>
@@ -194,7 +198,9 @@
       <span class="when">May 2017 – Nov 2017</span>
       <h3>Network Engineer</h3>
       <div class="org">Foods Unlimited by Suavis · Dhaka</div>
-      <ul><li>Managed servers, networks, CCTV, POS and display systems; covered night shifts independently and improved troubleshooting turnaround.</li></ul>
+      <ul>
+        <li>Managed servers, networks, CCTV, POS and display systems; covered night shifts independently and improved troubleshooting turnaround.</li>
+      </ul>
     </li>
     <li class="card rv">
       <span class="when">Aug 2014 – Nov 2014</span>
@@ -202,30 +208,49 @@
       <div class="org">Computersource Limited · Dhaka</div>
     </li>
   </ol>
+  <!-- /cms:experience -->
+</div></section>
 
-  <div class="grid2" style="margin-top:34px">
-    <div class="card rv">
-      <h3>Education</h3>
+<!-- ================= EDUCATION ================= -->
+<section id="education"><div class="wrap">
+  <div class="eyebrow">03 / education</div>
+  <h2>What I've studied.</h2>
+  <p class="sub">Degrees, certifications and professional training.</p>
+  <div class="card rv">
+    <h3>Education</h3>
+    <!-- cms:education -->
       <p><strong>BSc, Computer Science &amp; Engineering</strong><br>IUBAT, Dhaka · 2016–2021 · Major: Networking &amp; Telecommunications</p>
       <p><strong>Diploma in Engineering, Computer Technology</strong><br>Dhaka Polytechnic Institute · 2010–2015</p>
-    </div>
+    <!-- /cms:education -->
+  </div>
+  <div class="grid2 creds">
+  <!-- cms:certifications -->
     <div class="card rv">
-      <h3>Certifications &amp; training</h3>
+      <h3>Certifications</h3>
       <ul class="list-plain">
         <li>MikroTik Certified Routing Engineer (MTCRE)</li>
         <li>MikroTik Certified Network Associate (MTCNA)</li>
-        <li>CCNA Routing &amp; Switching training: New Horizons</li>
-        <li>RHCSA / RHCE training: New Horizons</li>
       </ul>
     </div>
+  <!-- /cms:certifications -->
+  <!-- cms:trainings -->
+    <div class="card rv">
+      <h3>Training</h3>
+      <ul class="list-plain">
+        <li>CCNA Routing &amp; Switching: New Horizons</li>
+        <li>RHCSA / RHCE: New Horizons</li>
+      </ul>
+    </div>
+  <!-- /cms:trainings -->
   </div>
 </div></section>
 
 <!-- ================= PROJECTS ================= -->
 <section id="projects"><div class="wrap">
-  <div class="eyebrow">03 / projects</div>
+  <div class="eyebrow">04 / projects</div>
   <h2>Networks I've designed.</h2>
   <p class="sub">Banking, government and industrial connectivity, from the link survey to the IP scheme.</p>
+  <!-- cms:projects -->
   <div class="projects">
     <article class="card proj rv">
       <div class="meta">2023 – 2025 · Government</div>
@@ -271,11 +296,12 @@
       <a class="project-link" href="https://github.com/rabsrabi26/MIMO-Scheduling-Simulation" target="_blank" rel="noopener noreferrer">Explore MATLAB source code <span aria-hidden="true">↗</span></a>
     </article>
   </div>
+  <!-- /cms:projects -->
 </div></section>
 
 <!-- ================= LAB ================= -->
 <section id="lab"><div class="wrap">
-  <div class="eyebrow">04 / lab</div>
+  <div class="eyebrow">05 / lab</div>
   <h2>Don't just read it. Run it.</h2>
   <p class="sub">Explore a browser-side port of my reviewed, event-driven MATLAB scheduling simulator, then use the subnet calculator for practical IPv4 planning.</p>
 
@@ -394,7 +420,9 @@
 
 <!-- ================= RESEARCH ================= -->
 <section id="research"><div class="wrap">
-  <div class="eyebrow">05 / research</div>
+  <div class="eyebrow">06 / research</div>
+  <!-- cms:research -->
+  <div class="study">
   <h2>Scheduling smarter in 5G massive MIMO.</h2>
   <p class="sub">BSc thesis, IUBAT, Fall 2020 · Supervisor: Md. Rashedul Islam</p>
   <div class="grid2">
@@ -416,13 +444,16 @@
     <div class="stat rv"><div class="n">O(K log K)</div><div class="l">complexity, feasible for real-time base-station use</div></div>
   </div>
   <p class="quote rv">Future directions I'd like to pursue: multi-cell interference, imperfect CSI, and reinforcement learning to tune α and β on the fly.</p>
+  </div>
+  <!-- /cms:research -->
 </div></section>
 
 <!-- ================= SKILLS ================= -->
 <section id="skills"><div class="wrap">
-  <div class="eyebrow">06 / toolbox</div>
+  <div class="eyebrow">07 / toolbox</div>
   <h2>What I work with.</h2>
   <p class="sub">&nbsp;</p>
+  <!-- cms:skills -->
   <div class="skills">
     <div class="card rv"><h3>Routing &amp; switching</h3><div class="tags"><span class="tag">BGP</span><span class="tag">OSPF</span><span class="tag">VLAN</span><span class="tag">STP</span><span class="tag">GRE</span><span class="tag">EoIP</span><span class="tag">PPTP</span><span class="tag">TCP/IP</span><span class="tag">VPN</span><span class="tag">DNS</span><span class="tag">DHCP</span></div></div>
     <div class="card rv"><h3>Hardware</h3><div class="tags"><span class="tag">MikroTik RouterOS</span><span class="tag">Cisco IOS</span><span class="tag">Huawei</span><span class="tag">Ubiquiti</span><span class="tag">Cambium</span></div></div>
@@ -431,11 +462,12 @@
     <div class="card rv"><h3>Tools</h3><div class="tags"><span class="tag">Wireshark</span><span class="tag">WinBox</span><span class="tag">UNMS</span><span class="tag">GNS3</span><span class="tag">Packet Tracer</span><span class="tag">Python</span><span class="tag">MATLAB</span></div></div>
     <div class="card rv"><h3>Management</h3><div class="tags"><span class="tag">Team leadership</span><span class="tag">SLA compliance</span><span class="tag">Incident management</span><span class="tag">KPI reporting</span><span class="tag">Resource planning</span><span class="tag">Training</span></div></div>
   </div>
+  <!-- /cms:skills -->
 </div></section>
 
 <!-- ================= CONTACT ================= -->
 <section id="contact"><div class="wrap">
-  <div class="eyebrow">07 / contact</div>
+  <div class="eyebrow">08 / contact</div>
   <h2>Let's talk networks.</h2>
   <p class="sub">Hiring, collaborating on research, or have a link that won't come up? Write to me.</p>
   <div class="contact">
@@ -503,7 +535,7 @@
 
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <script src="/assets/lab.js?v=brand-20261127"></script>
-<script src="/assets/app.js?v=brand-20261127"></script>
+<script src="/assets/app.js?v=20261129"></script>
 <script src="/assets/research.js?v=1"></script>
 </body>
 </html>

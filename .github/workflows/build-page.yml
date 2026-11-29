@@ -1,0 +1,46 @@
+name: Build portfolio page
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/portfolio.json
+      - scripts/build-page.mjs
+      - .github/workflows/build-page.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Shared with the sitemap workflow so the two never commit at the same time.
+concurrency:
+  group: sitemap
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Build index.html and sitemap.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          node scripts/build-page.mjs
+          if git diff --quiet -- index.html; then
+            echo "index.html is already up to date"
+          else
+            git commit -m "Build portfolio page from data/portfolio.json" -- index.html
+          fi
+
+          # Commits made by this workflow do not start the sitemap workflow, so build it here.
+          node scripts/build-sitemap.mjs
+          if ! git diff --quiet -- sitemap.xml; then
+            git commit -m "Update sitemap.xml" -- sitemap.xml
+          fi
+
+          git push || { git pull --rebase && git push; }
