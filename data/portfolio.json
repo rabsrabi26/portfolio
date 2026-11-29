@@ -1,0 +1,353 @@
+{
+  "hero": {
+    "summary": "4+ years running ISP operations: leading up to **17 engineers** across five branches at **99.9% uptime**, designing enterprise VPNs for banks and police, and researching how **5G massive MIMO** schedulers can serve latency-critical users first.",
+    "badgeTop": "**MTCRE** · **MTCNA** certified",
+    "badgeBottom": "BSc CSE · IUBAT"
+  },
+  "stats": [
+    {
+      "number": "17",
+      "suffix": "",
+      "label": "engineers led across 5 branches"
+    },
+    {
+      "number": "99.9",
+      "suffix": "%",
+      "label": "network uptime maintained"
+    },
+    {
+      "number": "68",
+      "suffix": "+",
+      "label": "enterprise links designed & migrated"
+    },
+    {
+      "number": "98",
+      "suffix": "–99%",
+      "label": "first-time-right link activations"
+    },
+    {
+      "number": "20",
+      "suffix": "+",
+      "label": "technical training sessions delivered"
+    }
+  ],
+  "about": {
+    "heading": "Operations leader with a researcher's curiosity.",
+    "intro": "I live between two worlds: the real-time pressure of an ISP network operations floor, and the maths of wireless resource allocation.",
+    "cards": [
+      {
+        "title": "In the field",
+        "paragraphs": [
+          "I design, deploy and troubleshoot secure networks for ISPs and enterprises, from FTTX and GPON access to microwave and radio links, MikroTik, Cisco and Huawei cores, and BGP/OSPF routing. I've run branches and a multi-district zone, standardised incident response (cutting mean time to resolution by 20%) and trained engineers to diagnose faster.",
+          "Today at **Link3 Technologies** I'm the technical escalation point for complex client issues and own end-to-end link commissioning."
+        ]
+      },
+      {
+        "title": "In the lab",
+        "paragraphs": [
+          "My BSc thesis proposed two lightweight schedulers for 5G massive MIMO that rank users by *where they are* and *what they're doing*, and showed up to 44% lower average waiting time than Round Robin in the thesis's baseline scenario, at O(K log K) cost.",
+          "I'm interested in wireless communications, 5G/6G and AI-assisted network optimisation. Open to research collaborations."
+        ]
+      }
+    ],
+    "tags": [
+      "Bengali · native",
+      "English · full professional",
+      "IoT: Arduino, Raspberry Pi",
+      "Network security",
+      "Volunteer: Bangladesh Fire Service & Civil Defence"
+    ]
+  },
+  "experience": {
+    "heading": "Where I've worked.",
+    "intro": "From a restaurant-chain IT desk to leading a zone of five ISP branches.",
+    "jobs": [
+      {
+        "period": "Oct 2025 – Present",
+        "title": "Senior Support Engineer",
+        "organisation": "Link3 Technologies Limited · Dhaka",
+        "points": [
+          "Coordinate daily field-support operations, resolving roughly 50–75 tickets a day within SLA.",
+          "Lead end-to-end link commissioning, including ONU provisioning on CDATA and VSOL OLTs, with a 98–99% first-time-right activation rate.",
+          "Primary escalation point for complex client issues on MikroTik, Huawei and Cisco devices.",
+          "Translate enterprise requirements into precise MikroTik configurations, reducing post-deployment support incidents."
+        ],
+        "roles": []
+      },
+      {
+        "period": "Mar 2022 – Jun 2025",
+        "title": "Amber IT Limited",
+        "organisation": "Comilla, Chattogram · 3 yrs 4 mos",
+        "points": [],
+        "roles": [
+          {
+            "period": "Jan 2025 – Jun 2025",
+            "title": "Zonal In-Charge · Comilla, Chandpur & Lakshmipur",
+            "points": [
+              "Ran network operations and field teams across 5 branches, leading 17 engineers to sustain 99.9% uptime.",
+              "Standardised regional deployment and incident-response protocols, cutting MTTR by 20%."
+            ]
+          },
+          {
+            "period": "Apr 2022 – Dec 2024",
+            "title": "Branch In-Charge · Comilla",
+            "points": [
+              "Directed branch operations (maintenance, new link rollouts, customer support) at 99% service uptime.",
+              "Built internal training that improved diagnostic accuracy and reduced service interruptions by 15%.",
+              "Streamlined inventory and logistics, improving resource-allocation efficiency by 15%."
+            ]
+          },
+          {
+            "period": "Mar 2022 – Jun 2025",
+            "title": "Assistant Network Engineer",
+            "points": [
+              "Site surveys and installation planning; Tier-2/3 support for enterprise and residential clients.",
+              "Supervised the fibre and RF transmission team, reducing network downtime by 15%."
+            ]
+          }
+        ]
+      },
+      {
+        "period": "May 2017 – Nov 2017",
+        "title": "Network Engineer",
+        "organisation": "Foods Unlimited by Suavis · Dhaka",
+        "points": [
+          "Managed servers, networks, CCTV, POS and display systems; covered night shifts independently and improved troubleshooting turnaround."
+        ],
+        "roles": []
+      },
+      {
+        "period": "Aug 2014 – Nov 2014",
+        "title": "Intern",
+        "organisation": "Computersource Limited · Dhaka",
+        "points": [],
+        "roles": []
+      }
+    ]
+  },
+  "education": [
+    {
+      "title": "BSc, Computer Science & Engineering",
+      "details": "IUBAT, Dhaka · 2016–2021 · Major: Networking & Telecommunications"
+    },
+    {
+      "title": "Diploma in Engineering, Computer Technology",
+      "details": "Dhaka Polytechnic Institute · 2010–2015"
+    }
+  ],
+  "certifications": [
+    "MikroTik Certified Routing Engineer (MTCRE)",
+    "MikroTik Certified Network Associate (MTCNA)",
+    "CCNA Routing & Switching training: New Horizons",
+    "RHCSA / RHCE training: New Horizons"
+  ],
+  "projects": {
+    "heading": "Networks I've designed.",
+    "intro": "Banking, government and industrial connectivity, from the link survey to the IP scheme.",
+    "items": [
+      {
+        "meta": "2023 – 2025 · Government",
+        "highlight": "30+",
+        "highlightNote": "links",
+        "title": "Bangladesh Police VPN Network",
+        "description": "Designed a cost-efficient VPN infrastructure connecting 30+ links across the Comilla region, backed by physical link surveys and fibre, radio and GSM-based link planning.",
+        "tags": [
+          "OSPF",
+          "GRE tunnels",
+          "Fibre",
+          "Radio planning"
+        ],
+        "linkUrl": "",
+        "linkText": ""
+      },
+      {
+        "meta": "2022 – 2025 · Banking",
+        "highlight": "10+",
+        "highlightNote": "links",
+        "title": "IFIC Bank CSSS",
+        "description": "Planned and designed network infrastructure for 10+ links, engineered for high availability on critical banking operations.",
+        "tags": [
+          "Fibre",
+          "Radio",
+          "IP networking",
+          "Ethernet"
+        ],
+        "linkUrl": "",
+        "linkText": ""
+      },
+      {
+        "meta": "2024 · Industrial",
+        "highlight": "20+",
+        "highlightNote": "links",
+        "title": "Modern Food Storage Facilities",
+        "description": "Architected secure, scalable connectivity for 20+ links using MikroTik EoIP and PPTP tunnels over FTTX.",
+        "tags": [
+          "MikroTik",
+          "EoIP",
+          "PPTP",
+          "FTTX"
+        ],
+        "linkUrl": "",
+        "linkText": ""
+      },
+      {
+        "meta": "2022 · Banking",
+        "highlight": "4",
+        "highlightNote": "CBS links",
+        "title": "Probashi Kollyan Bank CBS",
+        "description": "Designed a resilient network for four critical core-banking links through careful link planning and IP schema design.",
+        "tags": [
+          "Link planning",
+          "IP schema"
+        ],
+        "linkUrl": "",
+        "linkText": ""
+      },
+      {
+        "meta": "2022 · Banking",
+        "highlight": "0",
+        "highlightNote": "min downtime",
+        "title": "Sonali Bank CBS Migration",
+        "description": "Managed design and migration of four links with zero downtime during the cut-over.",
+        "tags": [
+          "Migration",
+          "Change management"
+        ],
+        "linkUrl": "",
+        "linkText": ""
+      },
+      {
+        "meta": "2020 · Research",
+        "highlight": "O(K log K)",
+        "highlightNote": "",
+        "title": "5G Massive MIMO Schedulers",
+        "description": "Two novel schedulers (location + service priority, and multilevel queue) benchmarked in MATLAB. Try a live version in the Lab below.",
+        "tags": [
+          "MATLAB",
+          "5G",
+          "QoS",
+          "RR · PF · Max C/I"
+        ],
+        "linkUrl": "https://github.com/rabsrabi26/MIMO-Scheduling-Simulation",
+        "linkText": "Explore MATLAB source code"
+      }
+    ]
+  },
+  "research": {
+    "heading": "Scheduling smarter in 5G massive MIMO.",
+    "intro": "BSc thesis, IUBAT, Fall 2020 · Supervisor: Md. Rashedul Islam",
+    "cards": [
+      {
+        "title": "Performance Evaluation of Different Scheduling Algorithms for Resource Allocation of Massive MIMO in 5G",
+        "paragraphs": [
+          "Massive MIMO base stations have more antennas than users, but deciding *who gets which resource, and when* is still hard when users have different channel quality and different latency needs. Classic schedulers (Round Robin, Proportional Fair, Max C/I) ignore service urgency.",
+          "The thesis proposes two lightweight alternatives and evaluates them against those baselines in MATLAB: 50 runs per point, five metrics, an ANOVA with Tukey post-hoc tests."
+        ],
+        "tags": [
+          "5G",
+          "Massive MIMO",
+          "Scheduling",
+          "QoS",
+          "MATLAB"
+        ]
+      },
+      {
+        "title": "The two algorithms",
+        "paragraphs": [
+          "**Location-and-Service Priority.** Each user gets a score `P = α·(1 − d/R) + β·S` combining proximity to the base station with a service-type weight (voice/video 1.0, text 0.5, data 0.2), then users are served in score order. Defaults: α = 0.7, β = 0.3.",
+          "**Multilevel Queue.** Users are first grouped into four distance rings, then priority-scheduled inside each ring, which suits clustered crowds like stadiums."
+        ],
+        "tags": []
+      }
+    ],
+    "figures": [
+      {
+        "value": "−44%",
+        "label": "average waiting time vs Round Robin (K=20, M=16)"
+      },
+      {
+        "value": "−31%",
+        "label": "average turnaround time vs Round Robin (same scenario)"
+      },
+      {
+        "value": "O(K log K)",
+        "label": "complexity, feasible for real-time base-station use"
+      }
+    ],
+    "quote": "Future directions I'd like to pursue: multi-cell interference, imperfect CSI, and reinforcement learning to tune α and β on the fly."
+  },
+  "skills": {
+    "heading": "What I work with.",
+    "intro": " ",
+    "groups": [
+      {
+        "title": "Routing & switching",
+        "tags": [
+          "BGP",
+          "OSPF",
+          "VLAN",
+          "STP",
+          "GRE",
+          "EoIP",
+          "PPTP",
+          "TCP/IP",
+          "VPN",
+          "DNS",
+          "DHCP"
+        ]
+      },
+      {
+        "title": "Hardware",
+        "tags": [
+          "MikroTik RouterOS",
+          "Cisco IOS",
+          "Huawei",
+          "Ubiquiti",
+          "Cambium"
+        ]
+      },
+      {
+        "title": "Access & transport",
+        "tags": [
+          "GPON",
+          "OLT (CDATA, VSOL)",
+          "FTTX",
+          "Microwave",
+          "PtP / PtMP radio"
+        ]
+      },
+      {
+        "title": "Systems & security",
+        "tags": [
+          "Firewalls",
+          "IDS / IPS",
+          "Linux (Ubuntu, RHEL, CentOS)",
+          "Server management"
+        ]
+      },
+      {
+        "title": "Tools",
+        "tags": [
+          "Wireshark",
+          "WinBox",
+          "UNMS",
+          "GNS3",
+          "Packet Tracer",
+          "Python",
+          "MATLAB"
+        ]
+      },
+      {
+        "title": "Management",
+        "tags": [
+          "Team leadership",
+          "SLA compliance",
+          "Incident management",
+          "KPI reporting",
+          "Resource planning",
+          "Training"
+        ]
+      }
+    ]
+  }
+}
