@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/assets/brand/tokens.css?v=20261127">
 <script>window.RABS_BRAND = { palette: false };</script>
 <script src="/assets/brand/brand.js?v=20261127"></script>
-<link rel="stylesheet" href="/assets/style.css?v=brand-20261127">
+<link rel="stylesheet" href="/assets/style.css?v=20261129d">
 
 <script type="application/ld+json">
 {
@@ -61,6 +61,7 @@
     <nav class="links" id="brand-nav" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
       <a href="#projects">Projects</a>
       <a href="#lab">Lab</a>
       <a href="#research">Research</a>
@@ -92,9 +93,7 @@
       <span class="chip"><i class="dot"></i><span>online · Dhaka, BD</span><span class="dim" id="ping">· ping …</span></span>
       <h1>Hi, I'm <span class="grad">Rabiul</span>.<br>I keep networks alive.</h1>
       <div class="role" aria-live="off"><span id="typed">Network &amp; Telecom Engineer</span><span class="caret"></span></div>
-      <!-- cms:hero -->
       <p class="lede">4+ years running ISP operations: leading up to <strong>17 engineers</strong> across five branches at <strong>99.9% uptime</strong>, designing enterprise VPNs for banks and police, and researching how <strong>5G massive&nbsp;MIMO</strong> schedulers can serve latency-critical users first.</p>
-      <!-- /cms:hero -->
       <div class="cta">
         <a class="btn primary" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>Get in touch</a>
         <a class="btn" href="#lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>Play with the Lab</a>
@@ -105,10 +104,8 @@
         <img src="/assets/photo.jpg" width="640" height="800" alt="Portrait of Rabiul Islam in a blue shirt and navy tie" fetchpriority="high">
         <div class="mono-fallback" aria-hidden="true">RI</div>
       </div>
-      <!-- cms:badges -->
       <span class="badge a"><b>MTCRE</b> · <b>MTCNA</b> certified</span>
       <span class="badge b">BSc CSE · IUBAT</span>
-      <!-- /cms:badges -->
     </div>
   </div>
 </div>
@@ -152,9 +149,9 @@
 <!-- ================= EXPERIENCE ================= -->
 <section id="experience"><div class="wrap">
   <div class="eyebrow">02 / experience</div>
-  <!-- cms:experience -->
   <h2>Where I've worked.</h2>
   <p class="sub">From a restaurant-chain IT desk to leading a zone of five ISP branches.</p>
+  <!-- cms:experience -->
   <ol class="tl">
     <li class="card rv">
       <span class="when">Oct 2025 – Present</span>
@@ -212,35 +209,48 @@
     </li>
   </ol>
   <!-- /cms:experience -->
+</div></section>
 
-  <div class="grid2" style="margin-top:34px">
-    <div class="card rv">
-      <h3>Education</h3>
-      <!-- cms:education -->
+<!-- ================= EDUCATION ================= -->
+<section id="education"><div class="wrap">
+  <div class="eyebrow">03 / education</div>
+  <h2>What I've studied.</h2>
+  <p class="sub">Degrees, certifications and professional training.</p>
+  <div class="card rv">
+    <h3>Education</h3>
+    <!-- cms:education -->
       <p><strong>BSc, Computer Science &amp; Engineering</strong><br>IUBAT, Dhaka · 2016–2021 · Major: Networking &amp; Telecommunications</p>
       <p><strong>Diploma in Engineering, Computer Technology</strong><br>Dhaka Polytechnic Institute · 2010–2015</p>
-      <!-- /cms:education -->
-    </div>
+    <!-- /cms:education -->
+  </div>
+  <div class="grid2 creds">
+  <!-- cms:certifications -->
     <div class="card rv">
-      <h3>Certifications &amp; training</h3>
-      <!-- cms:certifications -->
+      <h3>Certifications</h3>
       <ul class="list-plain">
         <li>MikroTik Certified Routing Engineer (MTCRE)</li>
         <li>MikroTik Certified Network Associate (MTCNA)</li>
-        <li>CCNA Routing &amp; Switching training: New Horizons</li>
-        <li>RHCSA / RHCE training: New Horizons</li>
       </ul>
-      <!-- /cms:certifications -->
     </div>
+  <!-- /cms:certifications -->
+  <!-- cms:trainings -->
+    <div class="card rv">
+      <h3>Training</h3>
+      <ul class="list-plain">
+        <li>CCNA Routing &amp; Switching: New Horizons</li>
+        <li>RHCSA / RHCE: New Horizons</li>
+      </ul>
+    </div>
+  <!-- /cms:trainings -->
   </div>
 </div></section>
 
 <!-- ================= PROJECTS ================= -->
 <section id="projects"><div class="wrap">
-  <div class="eyebrow">03 / projects</div>
-  <!-- cms:projects -->
+  <div class="eyebrow">04 / projects</div>
   <h2>Networks I've designed.</h2>
   <p class="sub">Banking, government and industrial connectivity, from the link survey to the IP scheme.</p>
+  <!-- cms:projects -->
   <div class="projects">
     <article class="card proj rv">
       <div class="meta">2023 – 2025 · Government</div>
@@ -291,7 +301,7 @@
 
 <!-- ================= LAB ================= -->
 <section id="lab"><div class="wrap">
-  <div class="eyebrow">04 / lab</div>
+  <div class="eyebrow">05 / lab</div>
   <h2>Don't just read it. Run it.</h2>
   <p class="sub">Explore a browser-side port of my reviewed, event-driven MATLAB scheduling simulator, then use the subnet calculator for practical IPv4 planning.</p>
 
@@ -410,8 +420,9 @@
 
 <!-- ================= RESEARCH ================= -->
 <section id="research"><div class="wrap">
-  <div class="eyebrow">05 / research</div>
+  <div class="eyebrow">06 / research</div>
   <!-- cms:research -->
+  <div class="study">
   <h2>Scheduling smarter in 5G massive MIMO.</h2>
   <p class="sub">BSc thesis, IUBAT, Fall 2020 · Supervisor: Md. Rashedul Islam</p>
   <div class="grid2">
@@ -433,15 +444,16 @@
     <div class="stat rv"><div class="n">O(K log K)</div><div class="l">complexity, feasible for real-time base-station use</div></div>
   </div>
   <p class="quote rv">Future directions I'd like to pursue: multi-cell interference, imperfect CSI, and reinforcement learning to tune α and β on the fly.</p>
+  </div>
   <!-- /cms:research -->
 </div></section>
 
 <!-- ================= SKILLS ================= -->
 <section id="skills"><div class="wrap">
-  <div class="eyebrow">06 / toolbox</div>
-  <!-- cms:skills -->
+  <div class="eyebrow">07 / toolbox</div>
   <h2>What I work with.</h2>
   <p class="sub">&nbsp;</p>
+  <!-- cms:skills -->
   <div class="skills">
     <div class="card rv"><h3>Routing &amp; switching</h3><div class="tags"><span class="tag">BGP</span><span class="tag">OSPF</span><span class="tag">VLAN</span><span class="tag">STP</span><span class="tag">GRE</span><span class="tag">EoIP</span><span class="tag">PPTP</span><span class="tag">TCP/IP</span><span class="tag">VPN</span><span class="tag">DNS</span><span class="tag">DHCP</span></div></div>
     <div class="card rv"><h3>Hardware</h3><div class="tags"><span class="tag">MikroTik RouterOS</span><span class="tag">Cisco IOS</span><span class="tag">Huawei</span><span class="tag">Ubiquiti</span><span class="tag">Cambium</span></div></div>
@@ -455,7 +467,7 @@
 
 <!-- ================= CONTACT ================= -->
 <section id="contact"><div class="wrap">
-  <div class="eyebrow">07 / contact</div>
+  <div class="eyebrow">08 / contact</div>
   <h2>Let's talk networks.</h2>
   <p class="sub">Hiring, collaborating on research, or have a link that won't come up? Write to me.</p>
   <div class="contact">
@@ -523,7 +535,7 @@
 
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <script src="/assets/lab.js?v=brand-20261127"></script>
-<script src="/assets/app.js?v=brand-20261127"></script>
+<script src="/assets/app.js?v=20261129"></script>
 <script src="/assets/research.js?v=1"></script>
 </body>
 </html>

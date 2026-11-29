@@ -1,9 +1,4 @@
 {
-  "hero": {
-    "summary": "4+ years running ISP operations: leading up to **17 engineers** across five branches at **99.9% uptime**, designing enterprise VPNs for banks and police, and researching how **5G massive MIMO** schedulers can serve latency-critical users first.",
-    "badgeTop": "**MTCRE** · **MTCNA** certified",
-    "badgeBottom": "BSc CSE · IUBAT"
-  },
   "stats": [
     {
       "number": "17",
@@ -59,8 +54,6 @@
     ]
   },
   "experience": {
-    "heading": "Where I've worked.",
-    "intro": "From a restaurant-chain IT desk to leading a zone of five ISP branches.",
     "jobs": [
       {
         "period": "Oct 2025 – Present",
@@ -136,14 +129,20 @@
     }
   ],
   "certifications": [
-    "MikroTik Certified Routing Engineer (MTCRE)",
-    "MikroTik Certified Network Associate (MTCNA)",
-    "CCNA Routing & Switching training: New Horizons",
-    "RHCSA / RHCE training: New Horizons"
+    {
+      "name": "MikroTik Certified Routing Engineer (MTCRE)",
+      "issuer": "",
+      "year": "",
+      "linkUrl": ""
+    },
+    {
+      "name": "MikroTik Certified Network Associate (MTCNA)",
+      "issuer": "",
+      "year": "",
+      "linkUrl": ""
+    }
   ],
   "projects": {
-    "heading": "Networks I've designed.",
-    "intro": "Banking, government and industrial connectivity, from the link survey to the IP scheme.",
     "items": [
       {
         "meta": "2023 – 2025 · Government",
@@ -234,51 +233,67 @@
     ]
   },
   "research": {
-    "heading": "Scheduling smarter in 5G massive MIMO.",
-    "intro": "BSc thesis, IUBAT, Fall 2020 · Supervisor: Md. Rashedul Islam",
-    "cards": [
+    "studies": [
       {
-        "title": "Performance Evaluation of Different Scheduling Algorithms for Resource Allocation of Massive MIMO in 5G",
-        "paragraphs": [
-          "Massive MIMO base stations have more antennas than users, but deciding *who gets which resource, and when* is still hard when users have different channel quality and different latency needs. Classic schedulers (Round Robin, Proportional Fair, Max C/I) ignore service urgency.",
-          "The thesis proposes two lightweight alternatives and evaluates them against those baselines in MATLAB: 50 runs per point, five metrics, an ANOVA with Tukey post-hoc tests."
+        "heading": "Scheduling smarter in 5G massive MIMO.",
+        "intro": "BSc thesis, IUBAT, Fall 2020 · Supervisor: Md. Rashedul Islam",
+        "cards": [
+          {
+            "title": "Performance Evaluation of Different Scheduling Algorithms for Resource Allocation of Massive MIMO in 5G",
+            "paragraphs": [
+              "Massive MIMO base stations have more antennas than users, but deciding *who gets which resource, and when* is still hard when users have different channel quality and different latency needs. Classic schedulers (Round Robin, Proportional Fair, Max C/I) ignore service urgency.",
+              "The thesis proposes two lightweight alternatives and evaluates them against those baselines in MATLAB: 50 runs per point, five metrics, an ANOVA with Tukey post-hoc tests."
+            ],
+            "tags": [
+              "5G",
+              "Massive MIMO",
+              "Scheduling",
+              "QoS",
+              "MATLAB"
+            ]
+          },
+          {
+            "title": "The two algorithms",
+            "paragraphs": [
+              "**Location-and-Service Priority.** Each user gets a score `P = α·(1 − d/R) + β·S` combining proximity to the base station with a service-type weight (voice/video 1.0, text 0.5, data 0.2), then users are served in score order. Defaults: α = 0.7, β = 0.3.",
+              "**Multilevel Queue.** Users are first grouped into four distance rings, then priority-scheduled inside each ring, which suits clustered crowds like stadiums."
+            ],
+            "tags": []
+          }
         ],
-        "tags": [
-          "5G",
-          "Massive MIMO",
-          "Scheduling",
-          "QoS",
-          "MATLAB"
-        ]
-      },
-      {
-        "title": "The two algorithms",
-        "paragraphs": [
-          "**Location-and-Service Priority.** Each user gets a score `P = α·(1 − d/R) + β·S` combining proximity to the base station with a service-type weight (voice/video 1.0, text 0.5, data 0.2), then users are served in score order. Defaults: α = 0.7, β = 0.3.",
-          "**Multilevel Queue.** Users are first grouped into four distance rings, then priority-scheduled inside each ring, which suits clustered crowds like stadiums."
+        "figures": [
+          {
+            "value": "−44%",
+            "label": "average waiting time vs Round Robin (K=20, M=16)"
+          },
+          {
+            "value": "−31%",
+            "label": "average turnaround time vs Round Robin (same scenario)"
+          },
+          {
+            "value": "O(K log K)",
+            "label": "complexity, feasible for real-time base-station use"
+          }
         ],
-        "tags": []
+        "quote": "Future directions I'd like to pursue: multi-cell interference, imperfect CSI, and reinforcement learning to tune α and β on the fly."
       }
-    ],
-    "figures": [
-      {
-        "value": "−44%",
-        "label": "average waiting time vs Round Robin (K=20, M=16)"
-      },
-      {
-        "value": "−31%",
-        "label": "average turnaround time vs Round Robin (same scenario)"
-      },
-      {
-        "value": "O(K log K)",
-        "label": "complexity, feasible for real-time base-station use"
-      }
-    ],
-    "quote": "Future directions I'd like to pursue: multi-cell interference, imperfect CSI, and reinforcement learning to tune α and β on the fly."
+    ]
   },
+  "trainings": [
+    {
+      "name": "CCNA Routing & Switching",
+      "issuer": "New Horizons",
+      "year": "",
+      "linkUrl": ""
+    },
+    {
+      "name": "RHCSA / RHCE",
+      "issuer": "New Horizons",
+      "year": "",
+      "linkUrl": ""
+    }
+  ],
   "skills": {
-    "heading": "What I work with.",
-    "intro": " ",
     "groups": [
       {
         "title": "Routing & switching",

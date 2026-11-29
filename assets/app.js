@@ -483,8 +483,9 @@
   function go(id) { var t = document.getElementById(id); if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
   var CMDS = [
     { t: 'Go to Home', k: 'home top start landing', h: '#top', f: function () { go('top'); } },
-    { t: 'Go to About', k: 'about bio profile summary intro education degree bsc cse iub at iubat university', h: '#about', f: function () { go('about'); } },
-    { t: 'Go to Experience', k: 'experience work jobs career timeline link3 technologies amber it operations senior support engineer zonal branch in charge network telecommunications ccna rhce rhcsa training', h: '#experience', f: function () { go('experience'); } },
+    { t: 'Go to About', k: 'about bio profile summary intro', h: '#about', f: function () { go('about'); } },
+    { t: 'Go to Experience', k: 'experience work jobs career timeline link3 technologies amber it operations senior support engineer zonal branch in charge network telecommunications', h: '#experience', f: function () { go('experience'); } },
+    { t: 'Go to Education', k: 'education degree bsc cse diploma iub at iubat university polytechnic certifications training mtcre mtcna ccna rhce rhcsa', h: '#education', f: function () { go('education'); } },
     { t: 'Go to Projects', k: 'projects work vpn bank police network enterprise bangladesh police ific sonali bank modern food storage probashi kollyan', h: '#projects', f: function () { go('projects'); } },
     { t: 'Open the Scheduler Lab', k: 'lab play sim simulation scheduler algorithm 5g mimo massive mimo wireless compare priority multilevel rr round robin pf proportional fair max ci fairness throughput delay antenna users channel path loss service queue event driven snr spectral efficiency rate factor shadowing workload monte carlo confidence interval' , h: '#lab', f: function () { window.showLabTab && showLabTab('sim'); go('lab'); } },
     { t: 'Re-run scheduler comparison', k: 'lab rerun random users refresh simulate run again', h: 'lab action', f: function () { go('lab'); var b = $('#reroll'); if (b) b.click(); } },

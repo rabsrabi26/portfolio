@@ -33,13 +33,21 @@ const head = key => lines(
   `  <p class="sub">${rich(data[key].intro, `${key}.intro`)}</p>`);
 const stat = (value, label) => `    <div class="stat rv"><div class="n">${value}</div><div class="l">${label}</div></div>`;
 
+// One card that lists every certificate or training. Hidden when the list is empty.
+const credentials = (key, heading) => list(data[key], key).length ? lines(
+  '    <div class="card rv">',
+  `      <h3>${heading}</h3>`,
+  '      <ul class="list-plain">',
+  each(data[key], key, (c, w) => {
+    const provider = c.issuer ? `: ${text(c.issuer, `${w}.issuer`)}` : '';
+    const year = c.year ? ` · ${text(c.year, `${w}.year`)}` : '';
+    const link = c.linkUrl ? ` <a class="project-link" href="${url(c.linkUrl, `${w}.linkUrl`)}" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a>` : '';
+    return `        <li>${text(c.name, `${w}.name`)}${provider}${year}${link}</li>`;
+  }),
+  '      </ul>',
+  '    </div>') : '';
+
 const sections = {
-  hero: () => `      <p class="lede">${rich(data.hero.summary, 'hero.summary')}</p>`,
-  // The photo badges style <b> (not <strong>) as their highlight.
-  badges: () => ['a', 'b'].map((side, i) => {
-    const key = ['badgeTop', 'badgeBottom'][i];
-    return `      <span class="badge ${side}">${rich(data.hero[key], `hero.${key}`).replace(/<(\/?)strong>/g, '<$1b>')}</span>`;
-  }).join('\n'),
   stats: () => each(data.stats, 'stats', (s, w) => {
     const n = String(s.number).trim();
     if (!/^\d+(\.\d+)?$/.test(n)) fail(`${w}.number must be a number such as 17 or 99.9.`);
@@ -59,7 +67,6 @@ const sections = {
     `    ${tags(data.about.tags, 'about.tags')}`,
     '  </div>'),
   experience: () => lines(
-    head('experience'),
     '  <ol class="tl">',
     each(data.experience.jobs, 'experience.jobs', (j, w) => lines(
       '    <li class="card rv">',
@@ -77,12 +84,9 @@ const sections = {
     '  </ol>'),
   education: () => each(data.education, 'education', (e, w) =>
     `      <p><strong>${text(e.title, `${w}.title`)}</strong><br>${rich(e.details, `${w}.details`)}</p>`),
-  certifications: () => lines(
-    '      <ul class="list-plain">',
-    each(data.certifications, 'certifications', (c, w) => `        <li>${rich(c, w)}</li>`),
-    '      </ul>'),
+  certifications: () => credentials('certifications', 'Certifications'),
+  trainings: () => credentials('trainings', 'Training'),
   projects: () => lines(
-    head('projects'),
     '  <div class="projects">',
     each(data.projects.items, 'projects.items', (p, w) => lines(
       '    <article class="card proj rv">',
@@ -94,22 +98,31 @@ const sections = {
       p.linkUrl ? `      <a class="project-link" href="${url(p.linkUrl, `${w}.linkUrl`)}" target="_blank" rel="noopener noreferrer">${text(p.linkText || 'View project', `${w}.linkText`)} <span aria-hidden="true">↗</span></a>` : '',
       '    </article>')),
     '  </div>'),
-  research: () => lines(
-    head('research'),
-    '  <div class="grid2">',
-    each(data.research.cards, 'research.cards', (c, w) => lines(
-      '    <div class="card rv">',
-      `      <h3>${text(c.title, `${w}.title`)}</h3>`,
-      each(c.paragraphs, `${w}.paragraphs`, (p, pw) => `      <p>${rich(p, pw)}</p>`),
-      list(c.tags, `${w}.tags`).length ? `      <div class="tags">${tags(c.tags, `${w}.tags`)}</div>` : '',
-      '    </div>')),
-    '  </div>',
-    '  <div class="fig">',
-    each(data.research.figures, 'research.figures', (f, w) => stat(text(f.value, `${w}.value`), text(f.label, `${w}.label`))),
-    '  </div>',
-    data.research.quote ? `  <p class="quote rv">${rich(data.research.quote, 'research.quote')}</p>` : ''),
+  // Each research entry has its own heading, cards, result figures and closing note.
+  research: () => each(data.research.studies, 'research.studies', (study, at) => {
+    const cards = list(study.cards, `${at}.cards`);
+    const figures = list(study.figures, `${at}.figures`);
+    return lines(
+      '  <div class="study">',
+      `  <h2>${text(study.heading, `${at}.heading`)}</h2>`,
+      `  <p class="sub">${rich(study.intro, `${at}.intro`) || '&nbsp;'}</p>`,
+      cards.length ? lines(
+        '  <div class="grid2">',
+        each(cards, `${at}.cards`, (c, w) => lines(
+          '    <div class="card rv">',
+          `      <h3>${text(c.title, `${w}.title`)}</h3>`,
+          each(c.paragraphs, `${w}.paragraphs`, (p, pw) => `      <p>${rich(p, pw)}</p>`),
+          list(c.tags, `${w}.tags`).length ? `      <div class="tags">${tags(c.tags, `${w}.tags`)}</div>` : '',
+          '    </div>')),
+        '  </div>') : '',
+      figures.length ? lines(
+        '  <div class="fig">',
+        each(figures, `${at}.figures`, (f, w) => stat(text(f.value, `${w}.value`), text(f.label, `${w}.label`))),
+        '  </div>') : '',
+      study.quote ? `  <p class="quote rv">${rich(study.quote, `${at}.quote`)}</p>` : '',
+      '  </div>');
+  }),
   skills: () => lines(
-    head('skills'),
     '  <div class="skills">',
     each(data.skills.groups, 'skills.groups', (g, w) => `    <div class="card rv"><h3>${text(g.title, `${w}.title`)}</h3><div class="tags">${tags(g.tags, `${w}.tags`)}</div></div>`),
     '  </div>')
