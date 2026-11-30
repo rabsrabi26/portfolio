@@ -28,7 +28,7 @@ The repository root is the site. Upload its **contents** (not the `.git` folder)
 
 - **Stats, experience, education, certifications, training, projects, toolbox, about, research:** use **Portfolio updates** or **About & research** at <https://auth.rabsrabi.com>, or edit `data/portfolio.json`. The **Build portfolio page** workflow then writes these into `index.html` and updates the sitemap. Do not edit between the `<!-- cms:... -->` markers in `index.html` by hand, because the next build replaces that text. To add newer research, use **Add research section**; the first entry is shown at the top. In longer text fields, `**bold**`, `*italic*` and `` `monospace` `` are supported. To build locally: `node scripts/build-page.mjs`
 - **Everything else** (headline, introduction, section headings outside About and Research, buttons, lab, contact, page title and search description): `index.html`
-- **Email address:** search for `islam.muhammed.rabiul@gmail.com` in `index.html` and `assets/app.js`
+- **Page title, search and sharing text, email, LinkedIn and GitHub links:** use **System settings → Site details** in the admin, or the `site` block in `data/portfolio.json`
 - **Colours and type:** shared with the other rabsrabi sites through the brand kit in `assets/brand/` (tokens and theme script). Do not edit those two files here; copy updates from <https://github.com/rabsrabi26/brand>. Page styles are in `assets/style.css`
 - **Photo:** replace `assets/photo.jpg` (4:5 portrait, about 640×800). If it is missing, the page shows an "RI" monogram instead.
 - **Social preview image:** `og-image.png` (1200×630)

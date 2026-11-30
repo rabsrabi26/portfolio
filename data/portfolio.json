@@ -378,5 +378,13 @@
         ]
       }
     ]
+  },
+  "site": {
+    "title": "Rabiul Islam — Network & Telecom Engineer",
+    "description": "Rabiul Islam: network and telecommunication engineer, ISP operations lead and 5G massive MIMO researcher from Dhaka, Bangladesh. MikroTik MTCRE certified.",
+    "shareDescription": "ISP operations, MikroTik/Cisco/Huawei networks, and 5G massive MIMO scheduling research.",
+    "email": "islam.muhammed.rabiul@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rabsrabi26",
+    "github": "https://github.com/rabsrabi26"
   }
 }

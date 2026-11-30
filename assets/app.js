@@ -5,7 +5,9 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var EMAIL = 'islam.muhammed.rabiul@gmail.com';
+  // The email address and profile links are written into index.html (see data/portfolio.json).
+  var EMAIL = ($('#copyMail') && $('#copyMail').getAttribute('data-email')) || 'islam.muhammed.rabiul@gmail.com';
+  function openProfile(name) { var a = $('.footer-socials a[aria-label="' + name + ' profile"]'); if (a) window.open(a.href, '_blank', 'noopener'); }
   var root = document.documentElement;
 
   /* ---------- toast ---------- */
@@ -494,9 +496,9 @@
     { t: 'Go to Toolbox', k: 'skills tools technology tech stack certifications mikrotik mtcre mtcna cisco huawei ubiquiti cambium bgp ospf vlan stp gpon olt fttx routing switching tcp ip lan wan vpn gre eoip pptp dns dhcp firewall ids ips linux wireshark nms gns3 packet tracer winbox unms fiber optic microwave ptp ptmp rhce rhcsa', h: '#skills', f: function () { go('skills'); } },
     { t: 'Go to Contact', k: 'hire reach message contact email', h: '#contact', f: function () { go('contact'); } },
     { t: 'Request my résumé', k: 'recruiter resume résumé cv curriculum vitae hiring job application download copy request', h: '#contact', f: function () { go('contact'); setTimeout(function () { var field = $('#rn'); if (field) field.focus(); }, 450); } },
-    { t: 'Open GitHub profile', k: 'github source code repositories repo portfolio', h: 'github.com', f: function () { window.open('https://github.com/rabsrabi26', '_blank', 'noopener'); } },
+    { t: 'Open GitHub profile', k: 'github source code repositories repo portfolio', h: 'github.com', f: function () { openProfile('GitHub'); } },
     { t: 'Open MATLAB simulation repository', k: 'github matlab mimo scheduler simulation code thesis source files', h: 'MIMO-Scheduling-Simulation', f: function () { window.open('https://github.com/rabsrabi26/MIMO-Scheduling-Simulation', '_blank', 'noopener'); } },
-    { t: 'Open LinkedIn profile', k: 'linkedin professional social profile', h: 'linkedin.com', f: function () { window.open('https://www.linkedin.com/in/rabsrabi26', '_blank', 'noopener'); } },
+    { t: 'Open LinkedIn profile', k: 'linkedin professional social profile', h: 'linkedin.com', f: function () { openProfile('LinkedIn'); } },
     { t: 'Copy email address', k: 'mail email clipboard copy contact', h: 'action', f: copyEmail },
     { t: 'Write me an email', k: 'contact mailto message send compose mail', h: 'action', f: function () { mailto('', '', ''); } },
     { t: 'Theme: Auto (follow system)', k: 'light dark mode system automatic', h: 'theme', f: function () { setMode('auto'); } },
