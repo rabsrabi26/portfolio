@@ -128,6 +128,29 @@ const sections = {
     '  </div>')
 };
 
+// Page title, search and sharing text, email and profile links. Only these exact spots change.
+function applySite(page) {
+  const site = data.site || fail('site is missing.');
+  const required = key => (text(site[key], `site.${key}`).trim() ? text(site[key], `site.${key}`) : fail(`site.${key} is required.`));
+  const link = key => url(site[key], `site.${key}`);
+  const email = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(site.email) ? site.email : fail('site.email must be an email address.');
+  link('linkedin');
+  link('github');
+  const swap = (pattern, value) => {
+    if (!pattern.test(page)) throw new Error(`index.html: could not find ${pattern}`);
+    page = page.replace(pattern, (_, before, after) => before + value + after);
+  };
+  swap(/(<title>).*?(<\/title>)/, required('title'));
+  swap(/(<meta name="description" content=")[^"]*(">)/, required('description'));
+  swap(/(<meta property="og:title" content=")[^"]*(">)/, required('title'));
+  swap(/(<meta property="og:description" content=")[^"]*(">)/, required('shareDescription'));
+  swap(/("sameAs": )\[.*?\](,)/, `[${[site.linkedin, site.github].map(v => JSON.stringify(v).replace(/</g, '\\u003c')).join(', ')}]`);
+  swap(/(id="copyMail" data-email=")[^"]*(")/, email);
+  swap(/(<a href=")[^"]*("[^>]*aria-label="LinkedIn profile")/, link('linkedin'));
+  swap(/(<a href=")[^"]*("[^>]*aria-label="GitHub profile")/, link('github'));
+  return page;
+}
+
 const file = new URL('index.html', root);
 let page = readFileSync(file, 'utf8');
 for (const [name, render] of Object.entries(sections)) {
@@ -136,5 +159,5 @@ for (const [name, render] of Object.entries(sections)) {
   const html = render();
   page = page.replace(block, (_, open, close) => open + html + close);
 }
-writeFileSync(file, page);
+writeFileSync(file, applySite(page));
 console.log(`index.html: ${Object.keys(sections).length} sections built`);
