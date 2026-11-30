@@ -1,7 +1,7 @@
 ---
+# The cPanel Git repository is /home/rabsrabico/public_html itself, so updating the
+# repository already updates the live site. There is nothing to copy. (Copying a file
+# onto itself fails.) cPanel needs at least one task to allow "Deploy HEAD Commit".
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/rabsrabico/public_html/
-    - /bin/cp -R 404.html CNAME index.html robots.txt sitemap.xml site.webmanifest apple-touch-icon.png favicon-32.png favicon.svg icon-192.png icon-512.png icon-maskable-512.png og-image.png $DEPLOYPATH
-    - /bin/cp -R assets $DEPLOYPATH
-    - /bin/cp .htaccess $DEPLOYPATH
+    - /bin/true
